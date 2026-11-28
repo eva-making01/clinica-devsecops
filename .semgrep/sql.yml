@@ -7,4 +7,6 @@ rules:
     pattern-sources:
       - pattern: req.$FUENTE.$X
     pattern-sinks:
-      - pattern: '"..." + $Y'
+      - patterns:
+          - pattern: $DB.query($Q, ...)
+          - focus-metavariable: $Q
