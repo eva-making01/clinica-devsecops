@@ -5,7 +5,7 @@ const db = mysql.createConnection({ host: 'localhost', user: 'clinica', database
 
   
 const consulta = "SELECT * FROM pacientes WHERE id = " + req.params.id;
-  app.get('/pacientes/:id', (req, res) => {
+  app.get('/pacientes/:id', (req, res) => 
   db.query(consulta, (err, filas) => res.json(filas));
 
   app.listen(3000);
